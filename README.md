@@ -1,6 +1,6 @@
 # Aerospike Engine
 
-A 2 kN kerolox truncated annular aerospike rocket engine, designed in Sri Lanka as a student project to be machined on a 5-axis CNC.
+A 2 kN kerolox truncated annular aerospike rocket engine, designed in Sri Lanka for the first time.
 
 ![Plug wall pressure at sea level against the design pressure](docs/images/fig3-plug-wall-pressure.png)
 
