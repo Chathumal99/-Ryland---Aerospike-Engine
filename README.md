@@ -1,4 +1,4 @@
-# Aerospike Engine
+# Ryland - Aerospike Engine
 
 A 2 kN kerolox truncated annular aerospike rocket engine, designed in Sri Lanka for the first time.
 
