@@ -51,4 +51,4 @@ ANSYS case and data files (`.cas.h5`, `.dat.h5`) are too large for GitHub and ar
 
 ## Author
 
-Chathumal
+Chathumal Ranganayaka (hello@chathumal.blog)
