@@ -8,7 +8,4 @@ Exported data from ANSYS Fluent (2021 R2). The solution files themselves (`.cas.
 | `wall-pressure-attempt14b-REJECTED.xy` | Same, Attempt 14b. Rejected: its far field had not relaxed to ambient (105 kPa instead of 101.3 kPa). Kept for the record |
 
 Add here:
-
-- Report files from Fluent: `fx_walls-rfile.out`, `mdot_in-rfile.out`, `mdot_net-rfile.out` (one subfolder per attempt, e.g. `attempt10/`)
 - Force report tables (screenshots or text)
-- `ANSYS.pdf`, the hand-written attempt notes for Attempts 01–07
